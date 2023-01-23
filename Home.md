@@ -1,5 +1,4 @@
-SISTEMAS OPERATIVOS
-
+**SISTEMAS OPERATIVOS**
 
 Es el software que se sitúa entre la máquina y los programas. Básicamente su función es administrar los recursos del sistema.
 La parte más importante de un sistema operativo es el kernel o núcleo, que se encarga de
