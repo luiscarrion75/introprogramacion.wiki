@@ -7,4 +7,4 @@ hay muchas aplicaciones y el acceso al hardware es limitado, el kernel decide ta
 aplicación podrá hacer uso de un dispositivo de hardware y durante cuánto tiempo.
 
 
-![](https://www.redeweb.com/wp-content/uploads/2021/03/sistemas-operativos-640x480-1.jpg)
+![](https://www.redeweb.com/wp-content/uploads/2021/03/sistemas-operativos-640x480-1.jpg)            
